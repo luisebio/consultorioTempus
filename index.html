@@ -29,8 +29,8 @@
   "address": {"@type": "PostalAddress", "addressLocality": "Caxias do Sul", "addressRegion": "RS", "addressCountry": "BR"},
   "sameAs": ["https://www.instagram.com/tempusconsultoriopsicologia/"],
   "employee": [
-    {"@type": "Person", "name": "Cassiano Santana", "jobTitle": "Psicólogo (CRP 07/27041)", "email": "mailto:kassianosantana@hotmail.com", "telephone": "+55-54-99907-9656"},
-    {"@type": "Person", "name": "Luana Gallo", "jobTitle": "Psicóloga (CRP 07/31130)", "email": "mailto:luanagallo28@gmail.com", "telephone": "+55-54-99603-8518"}
+    {"@type": "Person", "name": "Cassiano Santana", "jobTitle": "Psicólogo (CRP 07/27041)", "image": "img/cassiano.jpg", "sameAs": ["https://www.instagram.com/cassianosantana.psi/"], "email": "mailto:kassianosantana@hotmail.com", "telephone": "+55-54-99907-9656"},
+    {"@type": "Person", "name": "Luana Gallo", "jobTitle": "Psicóloga (CRP 07/31130)", "image": "img/luana.jpg", "sameAs": ["https://www.instagram.com/psicologa_luanagallo/"], "email": "mailto:luanagallo28@gmail.com", "telephone": "+55-54-99603-8518"}
   ]
 }
 </script>
@@ -117,7 +117,12 @@ section{scroll-margin-top:calc(var(--nav-h) + 8px)}
 .fichas{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .ficha{background:var(--rosa);border-radius:2px 2px 140px 2px;padding:44px 44px 52px;display:flex;flex-direction:column;position:relative}
 .ficha:nth-child(2){border-radius:2px 2px 2px 140px}
+.ficha-top{display:flex;align-items:center;gap:22px}
+.retrato{width:120px;height:120px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--linho);box-shadow:0 0 0 1px rgba(150,104,65,.45)}
 .ficha h3{font-size:2.3rem}
+@media (max-width:420px){.ficha-top{flex-direction:column;align-items:flex-start;gap:16px}.retrato{width:104px;height:104px}}
+.cont-top{display:flex;align-items:center;gap:16px}
+.cont-top img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
 .crp{margin-top:8px;font-size:.95rem;font-weight:600;color:var(--bronze-esc);letter-spacing:.01em}
 .ficha .resumo{margin-top:22px;color:var(--terra-2)}
 .ficha dl{margin:26px 0 0;display:grid;gap:14px}
@@ -228,9 +233,9 @@ footer{background:var(--terra);color:#d8c8bf;padding:64px 0 120px;font-size:.96r
     </div>
     <div class="fichas">
       <article class="ficha" aria-labelledby="cs">
-        <h3 id="cs">Cassiano Santana</h3>
-        <p class="crp">Psicólogo · CRP 07/27041</p>
-        <p class="resumo">Atende adultos e crianças em psicanálise e psicoterapia. Tem experiência com inclusão escolar e com o acompanhamento de pessoas com deficiência.</p>
+        <div class="ficha-top"><img class="retrato" src="img/cassiano.jpg" alt="Retrato do psicólogo Cassiano Santana" width="120" height="120" loading="lazy"><div><h3 id="cs">Cassiano Santana</h3>
+        <p class="crp">Psicólogo e psicanalista · CRP 07/27041</p></div></div>
+        <p class="resumo">Atendimento clínico para crianças, jovens e adultos, e Acompanhamento Terapêutico. Tem experiência com inclusão escolar e com o acompanhamento de pessoas com deficiência.</p>
         <dl>
           <div><dt>Formação</dt><dd>Psicologia pelo Centro Universitário FSG (2017). Especialização em Acompanhamento Terapêutico.</dd></div>
           <div><dt>Percurso</dt><dd>Membro da Escola de Estudos Psicanalíticos Freud/Lacan. Trabalhou na APADEV, com pessoas cegas ou com baixa visão, e por cinco anos em escolas, no apoio à inclusão.</dd></div>
@@ -238,12 +243,13 @@ footer{background:var(--terra);color:#d8c8bf;padding:64px 0 120px;font-size:.96r
         <div class="acoes">
           <a class="btn btn-terra" href="https://wa.me/5554999079656?text=Ol%C3%A1%2C%20Cassiano!%20Vim%20pelo%20site%20do%20Consult%C3%B3rio%20Tempus." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1l-1.7-.6c-3-1.3-5-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.2.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6 0l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>WhatsApp do Cassiano</a>
           <a class="btn btn-linha" href="mailto:kassianosantana@hotmail.com">E-mail</a>
+          <a class="btn btn-linha" href="https://www.instagram.com/cassianosantana.psi/" target="_blank" rel="noopener" aria-label="Instagram do Cassiano: @cassianosantana.psi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@cassianosantana.psi</a>
         </div>
       </article>
       <article class="ficha" aria-labelledby="lg">
-        <h3 id="lg">Luana Gallo</h3>
-        <p class="crp">Psicóloga · CRP 07/31130</p>
-        <p class="resumo">Atende adultos e crianças, com formação em psicanálise. Além do português, atende em francês, espanhol e inglês.</p>
+        <div class="ficha-top"><img class="retrato" src="img/luana.jpg" alt="Retrato da psicóloga Luana Gallo" width="120" height="120" loading="lazy"><div><h3 id="lg">Luana Gallo</h3>
+        <p class="crp">Psicóloga e psicanalista · CRP 07/31130</p></div></div>
+        <p class="resumo">Atende adultos e crianças, com formação em psicanálise. Tem consultório em Caxias do Sul, no Tempus, e também atende em Porto Alegre. Além do português, atende em francês, espanhol e inglês.</p>
         <dl>
           <div><dt>Formação</dt><dd>Psicologia pela FSG Caxias do Sul (2018). Pós-graduação em Psicanálise: Técnica e Teoria pela UNISINOS (2020). Mestrado em Psicanálise: Clínica e Cultura pela UFRGS, iniciado em 2021.</dd></div>
           <div><dt>Percurso</dt><dd>Membro da Escola de Estudos Psicanalíticos (EEP) desde 2019.</dd></div>
@@ -251,6 +257,7 @@ footer{background:var(--terra);color:#d8c8bf;padding:64px 0 120px;font-size:.96r
         <div class="acoes">
           <a class="btn btn-terra" href="https://wa.me/5554996038518?text=Ol%C3%A1%2C%20Luana!%20Vim%20pelo%20site%20do%20Consult%C3%B3rio%20Tempus." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1l-1.7-.6c-3-1.3-5-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.2.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6 0l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg>WhatsApp da Luana</a>
           <a class="btn btn-linha" href="mailto:luanagallo28@gmail.com">E-mail</a>
+          <a class="btn btn-linha" href="https://www.instagram.com/psicologa_luanagallo/" target="_blank" rel="noopener" aria-label="Instagram da Luana: @psicologa_luanagallo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@psicologa_luanagallo</a>
         </div>
       </article>
     </div>
@@ -283,19 +290,21 @@ footer{background:var(--terra);color:#d8c8bf;padding:64px 0 120px;font-size:.96r
     <h2 id="ct-t">Contato</h2>
     <div class="cont-grid">
       <div class="cont">
-        <h3>Cassiano Santana</h3>
-        <p>Psicólogo · CRP 07/27041</p>
+        <div class="cont-top"><img src="img/cassiano.jpg" alt="" width="64" height="64" loading="lazy"><div><h3>Cassiano Santana</h3>
+        <p>Psicólogo · CRP 07/27041</p></div></div>
         <div class="acoes">
           <a class="btn btn-terra" href="https://wa.me/5554999079656?text=Ol%C3%A1%2C%20Cassiano!%20Vim%20pelo%20site%20do%20Consult%C3%B3rio%20Tempus." target="_blank" rel="noopener">WhatsApp (54) 99907-9656</a>
           <a class="btn btn-linha" href="mailto:kassianosantana@hotmail.com">kassianosantana@hotmail.com</a>
+          <a class="btn btn-linha" href="https://www.instagram.com/cassianosantana.psi/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@cassianosantana.psi</a>
         </div>
       </div>
       <div class="cont">
-        <h3>Luana Gallo</h3>
-        <p>Psicóloga · CRP 07/31130</p>
+        <div class="cont-top"><img src="img/luana.jpg" alt="" width="64" height="64" loading="lazy"><div><h3>Luana Gallo</h3>
+        <p>Psicóloga · CRP 07/31130</p></div></div>
         <div class="acoes">
           <a class="btn btn-terra" href="https://wa.me/5554996038518?text=Ol%C3%A1%2C%20Luana!%20Vim%20pelo%20site%20do%20Consult%C3%B3rio%20Tempus." target="_blank" rel="noopener">WhatsApp (54) 99603-8518</a>
           <a class="btn btn-linha" href="mailto:luanagallo28@gmail.com">luanagallo28@gmail.com</a>
+          <a class="btn btn-linha" href="https://www.instagram.com/psicologa_luanagallo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@psicologa_luanagallo</a>
         </div>
       </div>
     </div>
@@ -315,8 +324,8 @@ footer{background:var(--terra);color:#d8c8bf;padding:64px 0 120px;font-size:.96r
         <p><a href="https://www.instagram.com/tempusconsultoriopsicologia/" target="_blank" rel="noopener">@tempusconsultoriopsicologia</a></p>
       </div>
       <div>
-        <p>Cassiano Santana, CRP 07/27041</p>
-        <p>Luana Gallo, CRP 07/31130</p>
+        <p>Cassiano Santana, CRP 07/27041 · <a href="https://www.instagram.com/cassianosantana.psi/" target="_blank" rel="noopener">@cassianosantana.psi</a></p>
+        <p>Luana Gallo, CRP 07/31130 · <a href="https://www.instagram.com/psicologa_luanagallo/" target="_blank" rel="noopener">@psicologa_luanagallo</a></p>
         <p>© <span id="ano">2026</span> Consultório Tempus</p>
       </div>
     </div>
